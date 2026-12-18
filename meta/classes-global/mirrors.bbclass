@@ -26,6 +26,7 @@ ${DEBIAN_MIRROR}	http://ftp.si.debian.org/debian/pool \
 ${DEBIAN_MIRROR}	http://ftp.es.debian.org/debian/pool \
 ${DEBIAN_MIRROR}	http://ftp.se.debian.org/debian/pool \
 ${DEBIAN_MIRROR}	http://ftp.tr.debian.org/debian/pool \
+${GNU_MIRROR}	https://gnu.katoptra.org/gnu \
 ${GNU_MIRROR}	https://mirrors.kernel.org/gnu \
 ${KERNELORG_MIRROR}	http://www.kernel.org/pub \
 ${GNUPG_MIRROR}	ftp://ftp.gnupg.org/gcrypt \
